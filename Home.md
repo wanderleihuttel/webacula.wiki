@@ -19,7 +19,7 @@ This is a fork of Webacula with some modifications that were not commited in ori
 - Set default password for root: bacula (just leave 'webacula_root_pwd' empty in db.conf)
 - New feature. Menu option to show the schedules
 
-Version: 7.5.2
+Version: 7.X
 Major version number of Webacula will match the major version number of Bacula.
 After some tests it looks this release works with Bacula 9.x too without any problem.
 
